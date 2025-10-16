@@ -1,0 +1,60 @@
+body {
+  font-family: Georgia, serif;
+  margin: 20px;
+  padding: 10px,20px;
+  background-color: black;
+  color: white;
+}
+
+header {
+  border-bottom: 10px solid red;
+  padding: 10px 20px;
+}
+
+.logo {
+  text-align: center;
+  fontsize: 2.5rem;
+  font-weight: bold;
+  transform: scaleX(-1);
+}
+
+nav ul {
+  list-style-position: left;
+  padding: 10px;
+  margin: 10px;
+}
+
+nav li {
+  margin: 5px 10px;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.post {
+  border-bottom: 1px solid black;
+  padding: 10px ;
+  cursor: pointer;
+}
+
+.post:hover {
+  background: whitesmoke;
+}
+
+.page .hidden {
+  display: none;
+}
+
+footer {
+  border-top: 10px solid black;
+  padding: 10px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+#articlePage {
+  margin-top: 150px;
+}
